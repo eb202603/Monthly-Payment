@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Monthly Payment/Monthly Payment.vcxproj" Id="d8093727-d444-43b4-b7ee-2bb037da9e07" />
+</Solution>
